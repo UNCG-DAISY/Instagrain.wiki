@@ -13,7 +13,7 @@ https://github.com/UNCG-DAISY/SandCam/commits/main)
 A 3D printed camera to measure sediment grain size in the field from pictures.
 
 
-![](https://github.com/UNCG-DAISY/SandCam/blob/main/SNC.jpg)
+<img src="https://github.com/UNCG-DAISY/SandCam/blob/main/SNC.jpg" width=50% height=50% />
 
 
 ---
