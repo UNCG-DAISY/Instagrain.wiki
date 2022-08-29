@@ -1,30 +1,39 @@
-# Hardware
+# Build a Camera:
 
-Full List of Materials can be found on the [`BOMv2.csv`](./BOMv2.csv)
+## Decide Which camera to Build:
 
----
-### Major Components
+There are 3 versions of the camera.
+- v1
+- v2
+- v3
 
-- Most of the major Components can be ordered from our Adafruit wishlist http://www.adafruit.com/wishlists/543790
-  - The Google Coral can be found at https://coral.ai/products/accelerator  
-  - The recommended microSD card can be bought on Amazon https://www.amazon.com/SanDisk-Extreme-microSDHC-UHS-3-SDSQXAF-032G-GN6MA/dp/B06XWMQ81P/
-  - Due to chip shortages in 2021 and 2022, the Raspberry Pi 4 may not be available on Adafruit
+## Necessary tools:
+- Soldering Iron
+- Soldering Wire
+- Flux
+- Wire Strippers
+- Metric Hex Bit Set
+- Imperial Allen Key Set
+
+## The case:
+
 - There are two STEP files that can be sent to Polycase* to order the custom-designed, CNC-machined camera housing (expect 1 to 3 week lead time). Polycase should alread have the "setup" complete, which reduces the overall unit cost. 
   - WQ-57C_LID.stp
   - WQ-57_Body.stp
 
 *Instructions for sending requests for custom CNC-machined parts are available at https://www.polycase.com/customized-enclosures 
+## Baseplate: 
 
+There is only one part that needs to be custom made or hand machined
+- [`WQ-57P-01.pdf`](./WQ-57P-01.pdf)
+
+The above file has all the necessary dimensions for hand machining, feel free to make any improvements and share!
 
 ---
-### Hardware
 
-The fastener hardware can be ordered from a Mcmaster-Carr cart https://www.mcmaster.com/order/rcvRtedOrd.aspx?ordid=2837271750220&lnktyp=txt 
+## Print necessary parts:
 
----
-### 3D Parts
-
-There are four `.stl` files
+For v2 and v3 of the camera, There are four `.stl` files for 
 - [`Camcover.stl`](./Camcover.stl)
 - [`screenbracket.stl`](./screenbracket.stl)
 - [`ledmountv2.stl`](./ledmountv2.stl)
@@ -34,17 +43,26 @@ We recommend printing all of them with a SLA printer with a build volumne of 14.
 
 Printing takes roughly 44.45hrs with a Form3/3+ printer (Look at [`BOMv2.csv`](./BOMv2.csv) for full part breakdown)
 
----
-### CNC Part
 
-There is only one part that needs to be custom made or hand machined
-- [`WQ-57P-01.pdf`](./WQ-57P-01.pdf)
+## Buy 'off-the-shelf' parts:
 
-The above file has all the necessary dimensions for hand machining, feel free to make any improvements and share!
+
+Full List of Materials can be found on the [`BOMv2.csv`](./BOMv2.csv)
 
 ---
+### Electronic Components:
 
-# Wiring Diagram
+- Most of the major Components can be ordered from our Adafruit wishlist http://www.adafruit.com/wishlists/543790
+  - The Google Coral can be found at https://coral.ai/products/accelerator  
+  - The recommended microSD card can be bought on Amazon https://www.amazon.com/SanDisk-Extreme-microSDHC-UHS-3-SDSQXAF-032G-GN6MA/dp/B06XWMQ81P/
+  - Due to chip shortages in 2021 and 2022, the Raspberry Pi 4 may not be available on Adafruit
+
+
+### Fasteners: 
+  The fastener hardware can be ordered from a Mcmaster-Carr cart https://www.mcmaster.com/order/rcvRtedOrd.aspx?ordid=2837271750220&lnktyp=txt 
+
+
+## Wiring diagrams:
 
 To assemble the camera, you will need the parts described in the bill of materials — [`BOMv2.csv`](./BOM.csv). 
 
@@ -52,34 +70,19 @@ A wiring diagram is available in Fritzing format — [`sandcamv2.fzz`](./sandcam
 
 ![image](https://user-images.githubusercontent.com/72474059/165810494-b4ed2cfe-21da-4d84-8d6e-5b2b56b211d7.png)
 
----
+## Build instructions:
 
-# Build Instructions 
-
----
-
-### Tools Needed 
-- Soldering Iron
-- Soldering Wire
-- Flux
-- Wire Strippers
-- Metric Hex Bit Set
-- Imperial Allen Key Set
-
-### Components 
-The Build Process is Broke down into 8 major parts:
+The Build Process is Broke down into 6 steps:
 - Soldering the Adafruit Ultimate GPS Hat and Neopixel board
-- Mounting the Screen
-- Coral mounting 
+- Mounting the Screens
 - Camera Assembly 
 - Installing Handles
 - Base Plate Assembly 
 - Final assembly
-- Focusing the Camera
 
 ---
 
- ### Step 1 --- Soldering 
+### Step 1 --- Soldering 
 First solder the GPIO header to the Adafruit ultimate GPS hat  
 ![IMG_6962](https://user-images.githubusercontent.com/72474059/165761674-ca67fa3f-2d08-4f01-a083-9d312f5fe1ef.JPG)
 
@@ -101,7 +104,6 @@ Tip: I recommend soldering the 5v and GND at different ends (Differenly then I d
 For the final step place the Neopixel Light into the [`ledmountv2.stl`](./ledmountv2.stl) 
 ![IMG_7032](https://user-images.githubusercontent.com/72474059/168943394-9fb79f5f-3cf2-4507-9d99-2d2912598311.JPG)
 
-
 ---
 
 ### Step 2 --- Mounting the Screen
@@ -121,11 +123,6 @@ Finish by putting the outside of the polycase lid to the backside of the Screen 
 ![IMG_6917](https://user-images.githubusercontent.com/72474059/164988931-baf984b2-621c-4751-8f05-0834f4efee7f.JPG)
 
 ---
-
-### Step 3 --- Mounting the Coral TPU
-Mounting the Coral TPU uses four 10mm M2.5 female to female hex standoffs, four 12mm M2.5 socket head screws, and four 6mm M2.5 socket head screws  
-This is a fairly starightforward step, for now we recommend it is mounted on the outside until tempature testing can be done with the Coral TPU on the inside
-![IMG_6969](https://user-images.githubusercontent.com/72474059/165763053-3cdb8e88-4223-462c-98ff-5da2f3b9c861.JPG)
 
 ### Step 4 --- Camera Assembly
 For this step you will need eight 16mm female to male standoffs, four 2.5mm hex nuts, and four 6mm M2.5 socket head screws  
@@ -186,17 +183,3 @@ Connect the GPS to the adafruit ultimate GPS hat and zip tie in place to secure
 For the final step plug in the battery to the on/off button, the on/off button to the Raspi, and then the coral TPU to the Pi
 ![IMG_7104](https://user-images.githubusercontent.com/72474059/170065976-e1f2e2a2-fb11-434c-a90b-035699a6d926.JPG)
 
-
----
-
-### Step 8 --- Focusing the Camera 
-This is by far the hardest step, it is recommended to disconnect the screen and plug the raspi into a larger screen via hdmi   
-First remove the [`Camcover.stl`](./Camcover.stl) and attach the [`focuscover.stl`](./focuscover.stl) which allows for better access to the camera 
-Boot up the raspi and run the [`preview.py`](./preview.py) script
-Focus the camera by twisting the HD lens  (this step might take a while), it is recommened to keep a small apeture for a large depth of focus  
-Once the camera is in focus tighten down all the camera screws and place the [`Camcover.stl`](./Camcover.stl) on the case by inserting the pegs and twisting
-
-Finally the touch screen can be hooked back up and the Sandcam is now ready to work
-(pictures coming soon)
-
----

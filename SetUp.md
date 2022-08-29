@@ -2,10 +2,11 @@
 
 After assembling the case and wiring the electronics for the RPi (see the ['hardware directory'](../hardware)), it's time to get the Software and configurations set. 
 
-## Option 1
-Flash sd card with image from https://cshl.synology.me:5001/d/f/670216654824718296   
+## Option 1, Use our premade an image:
 
-## Option 2
+Flash sd card with image from https://cshl.synology.me:5001/d/f/670216654824718296
+
+## Option 2, Roll your own image
 ## Update Pi 
 
 Boot up Raspberry Pi and connect to internet, and update Raspberry Pi with commands
