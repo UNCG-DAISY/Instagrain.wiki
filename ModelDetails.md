@@ -16,3 +16,6 @@ Currently MobileNet V2 using Imagenet Weights with a new classifier head (Dense 
 
 Here are some basic ridge plots showing data distribution:
 
+<img src="https://user-images.githubusercontent.com/5330599/187186081-79afa1d0-5303-4110-9053-edfefa85ddf9.png" width=70% height=70%/>
+
+
