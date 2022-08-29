@@ -12,7 +12,7 @@ Welcome to the Instagrain wiki! The goal of the Instagrain project is to develop
 4) Provides [instructions for *using* the camera software](./Use.md)
 5) Provide [details about the ML model so operators understand the camera output (and its limits)](/ModelDetails.md)
 
-## Please keep remember:
+## Please remember:
 
 - Feel free to reach out, we would be happy to discuss the camera ( and collaborate)!
 
