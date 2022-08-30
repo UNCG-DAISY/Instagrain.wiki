@@ -4,13 +4,13 @@
 
 Welcome to the Instagrain wiki! The goal of the Instagrain project is to develop an open source & open hardware camera to measure sediment grain size in the field from pictures. The camera uses a deep learning model to estimate grain size from pictures (using tensorflow lite), but other options for grain size measurement are also possible (i.e., [pyDGS](https://github.com/dbuscombe-usgs/pyDGS) — software written by [Dan Buscombe](https://github.com/dbuscombe-usgs) that estimates grain size distribution using the continuous wavelet transform).
 
-## Goals of the wiki:
+## Contents of the wiki:
 
-1) Provides [instructions for *building* the camera](./Build.md)
-2) Provides [instructions for setting up the software on the camera](./SetUp.md)
-3) Provide [Tips and notes about focusing the camera](./Focusing.md)
-4) Provides [instructions for *using* the camera software](./Use.md)
-5) Provide [details about the ML model so operators understand the camera output (and its limits)](/ModelDetails.md)
+1) Instructions for [*building* the camera](./Build.md)
+2) Instructions for [setting up the software on the camera](./SetUp.md)
+3) Tips and notes about [focusing the camera](./Focusing.md)
+4) Instructions for [*using* the camera](./Use.md)
+5) [Details about the ML model](/ModelDetails.md) so operators understand the camera output (and its limits)
 
 ## Please remember:
 
