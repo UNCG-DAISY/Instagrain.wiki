@@ -6,11 +6,11 @@ Welcome to the Instagrain wiki! The goal of the Instagrain project is to develop
 
 ## Contents of the wiki:
 
-1) Instructions for [*building* the camera](./Build.md)
-2) Instructions for [setting up the software on the camera](./SetUp.md)
-3) Tips and notes about [focusing the camera](./Focusing.md)
-4) Instructions for [*using* the camera](./Use.md)
-5) [Details about the ML model](/ModelDetails.md) so operators understand the camera output (and its limits)
+1) Instructions for [*building* the camera](https://github.com/UNCG-DAISY/Instagrain/wiki/1.-Build-Camera)
+2) Instructions for [setting up the software on the camera](https://github.com/UNCG-DAISY/Instagrain/wiki/2.-Software-setup.md)
+3) Tips and notes about [focusing the camera](https://github.com/UNCG-DAISY/Instagrain/wiki/3.-Focusing-the-camera.md)
+4) Instructions for [*using* the camera](https://github.com/UNCG-DAISY/Instagrain/wiki/4.-Using-the-camera.md)
+5) [Details about the ML model](https://github.com/UNCG-DAISY/Instagrain/wiki/5.-Details-on-the-ML-model.md) so operators understand the camera output (and its limits)
 
 ## Please remember:
 
